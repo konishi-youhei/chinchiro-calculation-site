@@ -1,0 +1,29 @@
+name: お問い合わせ・不具合の報告
+description: チンチロ計算への不具合の報告、ご要望、ご質問
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **この内容は誰でも閲覧できる状態で公開されます。** 氏名・メールアドレス・電話番号などの個人情報は書かないでください。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 種類
+      options:
+        - 不具合の報告
+        - ご要望
+        - ご質問
+    validations:
+      required: true
+  - type: textarea
+    id: body
+    attributes:
+      label: 内容
+      description: 不具合の場合は、行った操作とそのときに起きたことを書いてください
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: iPhone の機種・iOS のバージョン・アプリのバージョン（不具合の場合）
+      placeholder: 例) iPhone 17 / iOS 27.2 / 1.0.0
